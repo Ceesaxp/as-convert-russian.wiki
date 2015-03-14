@@ -6,7 +6,7 @@ I have once in the past stumbled onto a small AppleScript solution that fixed th
 
 See
 
-  * [Implementation Details]()
+  * [Implementation Details](Implementation-Details)
   * [Installing Convert Russian]()
   * [Running Convert Russian]()
 

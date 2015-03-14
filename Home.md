@@ -12,6 +12,8 @@ See
 
 for details.
 
+There are, of course, [other ways](Alternative Methods) of doing the same.
+
 ----
 
 # Зачем это
